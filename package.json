@@ -1,0 +1,57 @@
+{
+  "name": "@devnovaa-id/bmkg",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Professional BMKG library for weather and earthquake data - ESM, TypeScript, fetch",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./cuaca": {
+      "types": "./dist/cuaca/index.d.ts",
+      "import": "./dist/cuaca/index.js",
+      "require": "./dist/cuaca/index.cjs"
+    },
+    "./gempa": {
+      "types": "./dist/gempa/index.d.ts",
+      "import": "./dist/gempa/index.js",
+      "require": "./dist/gempa/index.cjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "readme": "node readme-generator.js",
+    "build": "tsup",
+    "test": "node --test --import tsx --test-timeout=30000 test/library.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["bmkg", "cuaca", "gempa", "indonesia", "weather", "earthquake", "professional"],
+  "author": "Devnova ID",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devnovaa-id/bmkg.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devnovaa-id/bmkg/issues"
+  },
+  "homepage": "https://github.com/devnovaa-id/bmkg#readme",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/devnovaa-id"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

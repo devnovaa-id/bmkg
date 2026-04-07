@@ -1,0 +1,16 @@
+src/
+test/
+tsconfig.json
+tsup.config.ts
+*.map
+.gitignore
+.prettierrc
+.eslintrc
+node_modules/
+coverage/
+.vscode/
+.idea/
+*.log
+.env
+.DS_Store
+*.tsbuildinfo
